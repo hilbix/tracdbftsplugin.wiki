@@ -1,5 +1,10 @@
 <https://trac-hacks.org/wiki/TracDbftsPlugin> for Ubuntu 22.04.3 LTS
 
+See also:
+
+- <https://github.com/hilbix/tracbacklinkplugin/wiki>
+
+
 # Usage
 
 ```
