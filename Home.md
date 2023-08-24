@@ -8,10 +8,11 @@ See also:
 # Usage
 
 ```
+trac-admin my-trac initenv
+
 git submodule add https://github.com/hilbix/tracdbftsplugin.git
 ( cd tracdbftsplugin && python3 setup.py bdist_egg )
 
-trac-admin my-trac initenv
 ln -s tracdbftsplugin/dist/*.egg my-trac/plugins/
 
 trac-admin my-trac dbfts index
