@@ -13,7 +13,7 @@ trac-admin my-trac initenv
 git submodule add https://github.com/hilbix/tracdbftsplugin.git
 ( cd tracdbftsplugin && python3 setup.py bdist_egg )
 
-ln -s tracdbftsplugin/dist/*.egg my-trac/plugins/
+ln -s --relative tracdbftsplugin/dist/*.egg my-trac/plugins/
 
 trac-admin my-trac dbfts index
 ```
